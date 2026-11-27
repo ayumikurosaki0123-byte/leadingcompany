@@ -1,0 +1,333 @@
+@charset "utf-8";
+/* ■■■■■■■ページ共通■■■■■■■ */
+*, ::before, ::after {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+html {
+	scroll-padding-top: 70px;
+	scroll-behavior: smooth;
+  font-size: clamp(8px, 1.26vw, 14px);
+}
+img {
+  vertical-align: top;
+  max-width: 100%;
+  height: auto;
+}
+body {
+  line-height: 1.8;
+  color: #343A40;
+  height: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+main {
+  flex: 1;
+}
+.container {
+	max-width: 70rem;
+	margin: 0	auto;
+  padding: 0 2rem;
+}
+a {
+  text-decoration: none;
+  color: #343A40;
+}
+a:hover {
+  text-decoration: underline;
+}
+.menu {
+  display: flex;
+  list-style-type: none;
+}
+.menu a  {
+  padding: 1rem 2rem;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 4rem;
+  align-items: center;
+  background-color: #EEEEEE;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.5);
+  position: fixed;
+  width: 100%;
+  z-index: 1;  
+  height: 70px;
+}
+footer {
+  background-color: #EEEEEE;
+  text-align: center;
+  padding: 1rem 2rem;
+  
+}
+.copyright {
+  font-size: 0.9rem;
+}
+.mv img {
+  width: 100%;
+  height: auto;
+  margin-top: 70px;
+  margin-bottom: 7rem;
+}
+h1 {
+  display: flex;
+  align-items: center;
+  padding: 1.5rem 0;
+}
+h1 a {
+  display: flex;
+  align-items: center;
+}
+h1 img {
+  width: 15rem;
+  height: auto;
+  min-width: 170px;
+}
+h2 {
+  font-size: 2.8rem;
+  line-height: 1.8;
+  text-align: center;
+  margin-bottom: 4rem;
+}
+h2 span {
+  font-size: 1.2rem;
+  font-weight: normal;
+  display: block;
+  border-top: solid 3px #00BEB6;
+}
+h3 {
+  text-align: center;
+  background-color: #004457;
+  color: #ffffff;
+  font-weight: normal;
+  padding: 5px 0;
+  margin-bottom: 4rem;
+}
+section {
+  margin-bottom: 7rem;
+}
+
+/* ■■■■■■■TOPページ■■■■■■■ */
+.news_txt {
+  background-color: #EEEEEE;
+  padding: 2rem 5rem;
+  margin: 0 100px;
+}
+.news_txt p {
+  padding-bottom: 1rem;
+}
+.news_txt p:last-child {
+  padding-bottom: 0px;
+} 
+.business_txt {
+  text-align: center;
+  margin-bottom: 7rem;
+}
+.box {
+  margin-bottom: 7rem;
+  display: flex;
+  justify-content: space-between;
+}
+.box img {
+  width: 55rem;
+}
+.box_txt {
+  width: 50rem;
+  height: auto;
+  padding-left: 2rem;
+}
+.copyright {
+  font-size: 1.2rem;
+}
+.map {
+  width: 55rem;
+  height: auto;
+}
+.map iframe {
+  width: 100%;
+  height: auto;
+  display: block;
+  aspect-ratio: 5/3;
+}
+
+/* ■■■■■■■社員情報■■■■■■■ */
+.members, .company, .recruit {
+  padding-top: 70px;
+}
+.members .box {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 4rem;
+}
+.members img {
+  width: 100%;
+}
+.members img:hover {
+  opacity: 0.7;
+}
+/* 画像をクリックできることを示す */
+.members img {
+  cursor: pointer;
+}
+/* モーダル */
+/* 背景 */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 10;
+  justify-content: center;
+  align-items: center;
+}
+.modal.is-open {
+  display: flex;
+}
+/* メッセージの枠 */
+.modal-content {
+  position: relative;
+  background: #fff;
+  width: 80%;
+  max-width: 800px;
+  padding: 3rem;
+}
+.modal-close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  border: none;
+  background: none;
+  font-size: 2rem;
+  cursor: pointer;
+}
+#modalPosition {
+  font-size: 1.3rem;
+  color: #00BEB6;
+  font-weight: bold;
+}
+#modalName {
+  font-size: 2rem;
+  font-weight: bold;
+  line-height: 1;
+  padding-bottom: 1.5rem;
+}
+#modalMessage {
+  white-space: pre-line;
+  line-height: 1.8;
+}
+.company table {
+  width: 55rem;
+  padding-left: 4rem;
+}
+.company table th, table td {
+  text-align: left;
+  padding: 1rem 0 ; 
+  vertical-align: top;
+}
+.company table th {
+  width: 0%;
+  white-space: nowrap;
+  padding-right: 2rem;
+}
+.company .company_img {
+  width: 50%;
+  height: auto;
+}
+.copyright {
+  font-size: 0.9rem;
+}
+.recruit table {
+  padding-left: 4rem;
+}
+.recruit table th, table td {
+  text-align: left;
+  padding: 1rem; 
+  vertical-align: top;
+}
+.recruit table th {
+  width: 0%;
+  white-space: nowrap;
+  padding-right: 4rem;
+}
+
+
+/* ビューポートの幅が 700px 以下の場合 */
+@media (max-width: 700px) {
+  .nav-button {
+      width: 60px;
+      height: 50px;
+      border: none;
+      border-radius: 6px;
+      background-color: #EEEEEE;
+      position: fixed;
+      top: 10px;
+      right: 10px;
+      z-index: 2;
+  }
+  .nav-button span {
+    width: 30px;
+    height: 2px;
+    background-color: #343A40;
+    position: absolute;
+    left: 14px;
+  }
+  .nav-button span:nth-child(1) {
+    top: 12px;
+  }
+  
+  .nav-button span:nth-child(2) {
+    top: 23px;
+  }
+  
+  .nav-button span:nth-child(3) {
+    top: 34px;
+  }
+  nav {
+    position: fixed;
+    top: 0;
+    left: 100%;
+    background-color: #EEEEEE;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    transition: 0.3s;
+  }
+
+  nav .menu {
+    display: block;
+    padding-top: 100px;
+  }
+  nav a {
+    display: block;
+    font-size: 30px;
+    padding: 20px 0;
+    text-align: center;
+  }
+  .menu-open nav {
+    left: 0;
+  }
+  .menu-open .nav-button span:nth-child(1) {
+    top: 23px;
+    transform: rotate(45deg);
+  }
+
+  .menu-open .nav-button span:nth-child(2) {
+    width: 0;
+    left: 50%;
+  }
+
+  .menu-open .nav-button span:nth-child(3) {
+    top: 23px;
+    transform: rotate(-45deg);
+  }
+  .nav-button span {
+    transition: 0.3s;
+  }
+  .news_txt {
+    margin: 0 20px;
+  }
+}
+}
