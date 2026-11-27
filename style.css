@@ -22,6 +22,12 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  font-family: "Noto Sans JP",
+    "Hiragino Kaku Gothic ProN",
+    "Hiragino Sans",
+    "Yu Gothic",
+    "Meiryo",
+    sans-serif;  
 }
 main {
   flex: 1;
